@@ -4,9 +4,9 @@ v0.3.0 · 中文口播、咨询录音与访谈。可在本地把原声片段做�
 
 ## 在 Codex 安装
 
-私有仓库的使用者需要先接受邀请，并在本机配置有读取权限的 GitHub 账号。把仓库地址和下面这段话一起发给 Codex。
+公开仓库，无需邀请。复制下面这段话给 Codex 即可。
 
-> 请用 skill-installer 安装这个仓库下的 jingtian-video-kit 子目录。先检查已有版本和本地修改，保留个人配置。安装后告诉我是否需要重启才能发现 Skill。按 references/run.md 使用独立环境跑虚构演示，媒体放到我的工作区，先不要下载语音模型。
+> 请用 skill-installer 安装 https://github.com/JingTian-JT/jingtian-video-kit/tree/main/jingtian-video-kit 。先检查已有版本和本地修改，保留个人配置。安装后告诉我是否需要重启才能发现 Skill。按 references/run.md 使用独立环境跑虚构演示，媒体放到我的工作区，先不要下载语音模型。
 
 ## 试用
 
