@@ -1,0 +1,12 @@
+*
+!/.gitignore
+!/README.md
+!/jingtian-video-kit/
+!/jingtian-video-kit/SKILL.md
+!/jingtian-video-kit/scripts/
+!/jingtian-video-kit/scripts/*.py
+!/jingtian-video-kit/references/
+!/jingtian-video-kit/references/*.md
+!/jingtian-video-kit/assets/
+!/jingtian-video-kit/assets/example.json
+!/jingtian-video-kit/assets/brief.md
